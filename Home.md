@@ -13,7 +13,7 @@ To flash the goggles firmware if normal flashing methods are unavailable you'll 
 * Re-connect the main power board cable
 * Point a fan at the entry slit of the plastic shield of the Goggle main board on the short side
 * Plug your USB flash drive into your OTG adapter
-* Plug your OTG adapter into internal micro-b USB port on the Goggles main board
+* Plug your OTG adapter into the internal micro-b USB port on the Goggles main board
 * Open a serial terminal to the debug UART (eg. with Putty on Windows)
 * Power on the Goggles
 * Quickly mash Enter into the debug console until a prompt appears
@@ -27,7 +27,7 @@ spl upgrade finish, please reset the board...
 
 Congrats, your Goggles have been restored.
 
-You may wish to power cycle, wait for the Goggles finish booting and attempt logging in. After a while you'll see a bunch of the same massages repeating, which means the OS has start. Hit the enter key and you should get a login prompt. Use `root` and `artosyn` to log in.
+You may wish to power cycle, wait for the Goggles finish booting and attempt logging in. After a while you'll see a bunch of the same massages repeating, which means the OS has started. Hit the Enter key and you should get a login prompt. Use `root` and `artosyn` to log in.
 
 ```
 {50:remote_i2c_utils_ctl} [error] ioctl proc 0x2 - ret : -1
