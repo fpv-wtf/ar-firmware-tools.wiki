@@ -6,6 +6,7 @@ To flash the goggles firmware if normal flashing methods are unavailable you'll 
 * Eject the drive cleanly
 * [Open the Goggles and pull the main board](https://www.youtube.com/watch?v=ivGdai8Y31E)
 * Connect your serial adapter to the debug UART port
+![image01sd2](https://user-images.githubusercontent.com/457157/179633028-850f68ef-281e-41b6-a36a-f49a1d090886.jpg)
     * GND goes to GND, TX goes to RX and RX goes to TX
     * Use probes if you have them
     * Or solder a header to the thru-holes so you can use cables (it'll fit back in the case without wires connected)
