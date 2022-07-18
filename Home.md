@@ -15,7 +15,7 @@ To flash the goggles firmware if normal flashing methods are unavailable you'll 
 * Point a fan at the entry slit of the plastic shield of the Goggle main board on the short side
 * Plug your USB flash drive into your OTG adapter
 * Plug your OTG adapter into the internal micro-b USB port on the Goggles main board
-* Open a serial terminal to the debug UART (eg. with Putty on Windows)
+* Open a serial terminal to the debug UART with baud rate 115200 (eg. with Putty on Windows)
 * Power on the Goggles
 * Quickly mash Enter into the debug console until a prompt appears
 * Type in the password `welcome2anddy` and hit Enter
