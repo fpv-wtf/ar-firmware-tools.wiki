@@ -18,6 +18,8 @@ To flash the goggles firmware if normal flashing methods are unavailable you'll 
 * Open a serial terminal to the debug UART with baud rate 115200 (eg. with Putty on Windows)
 * Power on the Goggles
 * Quickly mash Enter into the debug console until a prompt appears
+   * You only have a few seconds to react. If you're too late it either won't work or you will be asked for a username instead of a password.
+   * Just power cycle the goggles and try again
 * Type in the password `welcome2anddy` and hit Enter
 * Type in `artosyn_upgrade` and hit enter
 
