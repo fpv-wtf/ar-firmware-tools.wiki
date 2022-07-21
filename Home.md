@@ -1,4 +1,4 @@
-To flash the goggles firmware if normal flashing methods are unavailable you'll need a Micro-b USB OTG adapter, a USB flash drive (to be formatted) and a USB serial adapter (eg. CP210, even BF passthrough should work).
+To flash the goggles firmware if normal flashing methods are unavailable you'll need a Micro-b USB OTG adapter, a USB flash drive (to be formatted) and a USB serial adapter (eg. FTDI, CP210, even BF passthrough should work).
 
 * Format your USB flash drive to FAT32
 * Place the desired firmware image (eg. Avatar_**Gnd**_21.22.5.img) in the root of the flash drive
@@ -30,7 +30,7 @@ spl upgrade finish, please reset the board...
 
 Congrats, your Goggles have been restored.
 
-You may wish to power cycle, wait for the Goggles finish booting and attempt logging in. After a while you'll see a bunch of the same massages repeating, which means the OS has started. Hit the Enter key and you should get a login prompt. Use `root` and `artosyn` to log in.
+You may wish to power cycle, wait for the Goggles finish booting and attempt logging in. After a while you'll see a bunch of the same massages repeating, which means the OS has started. If you flashed 21.22.5 or below hit the Enter key and you should get a login prompt. Use `root` and `artosyn` to log in. The password was changed in 23.23.4 and up, so you will not be able to log in on the latest firmwares.
 
 ```
 {50:remote_i2c_utils_ctl} [error] ioctl proc 0x2 - ret : -1
