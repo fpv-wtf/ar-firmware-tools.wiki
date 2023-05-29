@@ -1,3 +1,5 @@
+**Attention: The password was changed in FW 23.23.4 and up, this no longer works. WS hid the new password properly, we have not managed to reverse engineer it.**
+
 To flash the goggles firmware if normal flashing methods are unavailable you'll need a Micro-b USB OTG adapter, a USB flash drive (to be formatted) and a USB serial adapter (eg. FTDI, CP210, even BF passthrough should work).
 
 * Format your USB flash drive to FAT32
